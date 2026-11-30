@@ -10,7 +10,7 @@
 &nbsp;·&nbsp;
 [writing](https://saidmustafasaid.com/blog)
 &nbsp;·&nbsp;
-[linkedin](https://www.linkedin.com/in/said-mustafa-said/)
+[linkedin](https://www.linkedin.com/in/saidmustafasaid/)
 &nbsp;·&nbsp;
 [email](mailto:contact@saidmustafasaid.com)
 
